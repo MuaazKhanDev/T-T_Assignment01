@@ -1,3 +1,4 @@
+# Selenium script for job link extraction
 import csv
 import time
 from pathlib import Path
