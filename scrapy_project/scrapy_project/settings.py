@@ -1,3 +1,4 @@
+# Scrapy spider for job data extraction
 BOT_NAME = 'scrapy_project'
 
 SPIDER_MODULES = ['scrapy_project.spiders']
